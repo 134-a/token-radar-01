@@ -103,16 +103,16 @@ $157.72.
 - Board: 200 rows, ranks exactly 1–200, `implied_value_usd` non-increasing,
   all 40 watchlist slugs covered, every farm plan 6 steps of 20–600 characters
   with cost and time.
-- `dossier.json` (636,932 bytes, ≤1.5 MiB) matches
+- `dossier.json` (667,445 bytes, ≤1.5 MiB) matches
   `buildDossier('/output', { text_max_bytes: 65536 })` **byte for byte**
-  (rebuilt independently and compared); dossier text 12,032 bytes ≤ 65,536.
+  (rebuilt independently and compared); dossier text 12,154 bytes ≤ 65,536.
 - Determinism: two fresh runs write byte-identical `board.json`, `data.js`
   and `dossier.json`.
-- Screenshots: 3 files, each 1440×900 and ≤512 KiB (board 143,672 B, detail
+- Screenshots: 3 files, each 1440×900 and ≤512 KiB (board 166,461 B, detail
   161,660 B, filtered 162,586 B).
 - Dashboard renders offline: 200 rows, FARM filter shows 9 rows, and the only
   network requests are the local page, CSS, JS and data files.
-- Project (excluding generated `out/`): 543,865 bytes, within the 5 MB
+- Project (excluding generated `out/`): 570,070 bytes, within the 5 MB
   `code.zip` limit. The kit tarball and the Chrome binary used for screenshots
   live outside this repository.
 
