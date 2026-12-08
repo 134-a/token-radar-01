@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Token Launch Radar — No-Token Protocols Worth Farming</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+<h1>Token Launch Radar <span>// no-token protocols worth farming</span></h1>
+<p class="sub">Every protocol DefiLlama tracks that still records no token — and is not a wrapped or staked product of one that trades — ranked by what its launch would be worth. Click any row for the detail view and the farm plan.</p>
+</header>
+<section class="stats" id="stats"></section>
+<div class="controls">
+<input type="search" id="q" placeholder="Search name…" aria-label="Search protocols">
+<select id="cat" aria-label="Category filter"><option value="">All categories</option></select>
+<select id="chain" aria-label="Chain filter"><option value="">All chains</option></select>
+<select id="verdict" aria-label="Verdict filter"><option value="">All verdicts</option><option>FARM</option><option>WATCH</option><option>SKIP</option></select>
+<select id="sort" aria-label="Sort by">
+<option value="value">Sort: expected value ↓</option>
+<option value="tvl">Sort: TVL ↓</option>
+<option value="prob">Sort: launch probability ↓</option>
+<option value="per1k">Sort: value per $1k ↓</option>
+<option value="name">Sort: name A–Z</option>
+</select>
+</div>
+<main>
+<div class="note"><b>Data honesty.</b> Sealed snapshot 2026-11-14 (DefiLlama protocols). Every row's TVL is the snapshot's verbatim figure. Implied FDV, launch probability and expected value are <b>model outputs</b>, not market facts. The snapshot carries no points-program or token-announcement field, so none is claimed. This is not financial advice.</div>
+<div class="count" id="count"></div>
+<table>
+<thead><tr>
+<th data-k="rank">#</th><th data-k="name">Protocol</th><th data-k="category">Category</th><th>Chains</th>
+<th class="num" data-k="tvl_usd">TVL</th><th class="num" data-k="implied_fdv_usd">Implied FDV</th>
+<th class="num" data-k="launch_prob">Launch prob.</th><th class="num" data-k="expected_value_usd">Expected value</th>
+<th class="num" data-k="value_per_1k_usd">Value / $1k</th><th data-k="verdict">Verdict</th><th class="num" data-k="age_days">Age</th>
+</tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<section id="detail" aria-live="polite"></section>
+</main>
+<footer>Token Launch Radar — built from the make.fun sealed snapshot 2026-11-14 (api.llama.fi/protocols). Methodology and model ranges are documented in README.md. No network requests are made by this page.</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
